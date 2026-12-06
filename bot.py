@@ -69,8 +69,8 @@ def _env_int(name: str, default: int) -> int:
 
 class config:
     BOT_TOKEN = os.environ.get("BOT_TOKEN", "").strip()
-    ADMIN_ID = int(os.environ.get("ADMIN_ID", "8758775867"))
-    CHANNEL_USERNAME = os.environ.get("CHANNEL_USERNAME", "@ZenoX_Tools").strip()
+    ADMIN_ID = int(os.environ.get("ADMIN_ID", "9265728630"))
+    CHANNEL_USERNAME = os.environ.get("CHANNEL_USERNAME", "@ZenoX_ToX").strip()
     CHANNEL_LINK = os.environ.get("CHANNEL_LINK", "https://t.me/Zenox_Tools").strip()
     PORT = int(os.environ.get("PORT", "10000"))
     DB_PATH = os.environ.get("DB_PATH", "bot_database.db")
